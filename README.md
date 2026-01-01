@@ -1,14 +1,14 @@
-DocuMind AI – Intelligent Business Document Chatbot
+**DocuMind AI – Intelligent Business Document Chatbot**
 
 DocuMind AI is a smart AI-powered chatbot that allows businesses to easily interact with their internal documents. Whether it’s product catalogs, policies, FAQs, or other business documents, DocuMind AI enables users to ask questions in plain language and get accurate, context-aware answers in real-time.
 
 This project is built using modern AI tools, including LangChain, Hugging Face models, and Gradio, making it simple to set up and use.
 
-Overview
+**Overview**
 
 Businesses often struggle with managing internal documents and answering questions from employees or customers efficiently. DocuMind AI solves this by combining semantic search and large language models (LLMs).
 
-Here’s how it works:
+**Here’s how it works:**
 
 Document Upload – Users upload PDFs containing business information, such as catalogs or policies.
 
@@ -20,7 +20,7 @@ Retrieval-Augmented Generation (RAG) – When a user asks a question, the most r
 
 Interactive Chat – Users interact with a clean and simple Gradio chatbot interface, asking questions and receiving answers instantly.
 
-Features
+**Features**
 
 Upload PDFs: Support for any business document in PDF format
 
@@ -32,7 +32,7 @@ Easy-to-use interface: Web-based chatbot powered by Gradio
 
 Open-source AI: Uses Hugging Face models and LangChain for RAG
 
-Technology Stack
+**Technology Stack**
 
 Python – Programming language for the project
 
